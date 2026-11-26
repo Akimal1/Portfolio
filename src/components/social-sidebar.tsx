@@ -5,6 +5,7 @@ import {
   InstagramIcon,
   TelegramIcon,
   WhatsAppIcon,
+  LinkedInIcon,
 } from "./ui/social-icons";
 import { cn } from "@/lib/cn";
 
@@ -13,6 +14,7 @@ const icons: Record<SocialId, ComponentType<SVGProps<SVGSVGElement>>> = {
   whatsapp: WhatsAppIcon,
   telegram: TelegramIcon,
   github: GitHubIcon,
+  linkedin: LinkedInIcon,
 };
 
 const itemBase =
@@ -40,7 +42,9 @@ export function SocialSidebar() {
               )}
             >
               <Icon className="h-[18px] w-[18px]" />
-              <span className="sr-only">{social.name} — ссылка пока недоступна</span>
+              <span className="sr-only">
+                {social.name} — ссылка пока недоступна
+              </span>
             </span>
           );
         }
@@ -62,6 +66,7 @@ export function SocialSidebar() {
             )}
           >
             <Icon className="h-[18px] w-[18px] drop-shadow-[0_0_5px_rgba(73,255,138,0.35)] transition-[filter] duration-[250ms] ease-out group-hover:drop-shadow-[0_0_9px_rgba(73,255,138,0.65)] group-focus-visible:drop-shadow-[0_0_9px_rgba(73,255,138,0.65)]" />
+
             <span
               aria-hidden="true"
               className={cn(
